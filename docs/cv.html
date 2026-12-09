@@ -146,8 +146,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p>You can download my most recent CV here:</p>
-<p><a href="./CV_Jihyeonbae_Oct2026.pdf">📄 Download CV</a></p>
-<iframe src="./CV_Jihyeonbae_Oct2026.pdf" width="100%" height="800px" style="border: none;">
+<p><a href="./CV-Bae.pdf">📄 Download CV</a></p>
+<iframe src="./CV-Bae.pdf" width="100%" height="800px" style="border: none;">
 </iframe>
 
 
@@ -243,7 +243,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/Jihyeonbae\.github\.io\/jihyeonbae\.github\.io\/");
+      var filterRegex = new RegExp('/' + window.location.host + '/');
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
