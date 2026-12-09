@@ -4,3 +4,6 @@
 .term { color: #777; margin-left: 0.4rem; }
 h2 { border-bottom: 2px solid #2a7f9e; padding-bottom: 0.2rem; margin-top: 2rem; }
 h3 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; color: #2a7f9e; margin-top: 1.2rem; }
+details { margin-top: 0.4rem; }
+summary { cursor: pointer; color: #2a7f9e; font-size: 0.9rem; font-weight: 600; }
+details p { font-size: 0.92rem; color: #444; margin-top: 0.4rem; }
