@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: docs
   resources:
-    - CV_Jihyeonbae_Oct2026.
+    - CV_Jihyeonbae_Oct2026.pdf
     - papers/Survey_Paper_Writing.pdf
     - papers/Sovereignty_2026Dec.pdf
 
