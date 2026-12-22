@@ -32,8 +32,8 @@ How does the regime type composition of an Intergovernmental Organization's (IGO
 ## Working papers
 
 ::: {.paper}
-**Content or Cue? Conditional Messenger Effects of International Law**  
-[Revise & Resubmit]{.status} *International Studies Quarterly* · [PDF](papers/bae_content_or_cue.pdf)
+**[Content or Cue? Conditional Messenger Effects of International Law](papers/bae_content_or_cue.pdf){target="_blank"}**  
+[Revise & Resubmit]{.status} *International Studies Quarterly* ·
 
 <details>
 <summary>Abstract</summary>
@@ -68,12 +68,11 @@ How do authoritarian states contest the liberal international order within inter
 :::
 
 ::: {.paper}
-**The Domestic Sources of International Legal Rhetoric: Contesting Sovereignty Across Regimes**  
+**[The Domestic Sources of International Legal Rhetoric: Contesting Sovereignty Across Regimes](papers/Sovereignty_2026Dec.pdf){target="_blank"}**  
 [Under Review]{.status}  
 [Winner, 2027 Best Student Paper Award, ISA International Law Section]{.note}  
 [Winner, [2025 Stuart Scheingold Prize for Outstanding Paper in Public Law, University of Washington](https://www.polisci.washington.edu/news/2025/11/24/jihyeon-bae-wins-prestigious-scheingold-prize)]{.note}  
 [Presented at the Niehaus Center International Relations Faculty Colloquium, Princeton University]{.note}
-
 <details>
 <summary>Abstract</summary>
 
